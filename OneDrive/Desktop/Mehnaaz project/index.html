@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+    <title>Mehnaz</title>
+    <link rel="stylesheet" href="index.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css" rel="stylesheet">
+    <script src="index.js"></script>
+    <script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+</head>
+<body>
+    <header>
+        <div class="logo-container" id="logo">
+            <img src="Logo.png" alt="Logo" class="logo">
+        </div>
+        <nav>
+            <!-- Navbar (Visible on desktop, hidden on mobile by default) -->
+            <ul class="navbar" id="navbar">
+                <li><a href="#abaya-section">CLOTHING</a></li>
+                <li><a href="#Hijab">WATCH</a></li>
+                <li><a href="#Perfume">PERFUMES</a></li>
+                <li><a href="#about-us">ABOUT US</a></li>
+                <li><a href="Testimonies">TESTIMONIES </a></li>
+                <li><a href="https://medium.com/">BLOG</a></li>
+            </ul>
+        </nav>
+
+         <!-- Hamburger Icon for Mobile (visible on screens up to 455px) -->
+  <span class="hamburger" onclick="openSideNav()">&#9776;</span>
+  
+  <!-- Fullscreen Side Navigation for Mobile -->
+  <div id="sideNav" class="side-nav">
+    <a href="javascript:void(0)" class="closebtn" onclick="closeSideNav()">&times;</a>
+    <a href="Clothing" onclick="closeSideNav()">CLOTHING</a>
+    <a href="#Watch" onclick="closeSideNav()">WATCH</a>
+    <a href="#Perfume" onclick="closeSideNav()">PERFUMES</a>
+    <a href="#about-us" onclick="closeSideNav()">ABOUT US</a>
+    <a href="Testimonies" onclick="closeSideNav()">TESTIMONIES</a>
+    <a href="https://medium.com/" onclick="closeSideNav()">BLOG</a>
+  </div>
+        <div class="banner" id ="home">
+            <!-- Full-screen video -->
+            <video autoplay loop muted playsinline>
+                <source src="banner2video.mp4" type="video/mp4">
+                Your browser does not support the video tag.
+            </video>
+    
+            <!-- Centered Text with Typewriter Effect -->
+            <div class="banner-text">LIBERATING YET TRADITIONAL</div>          
+        </div>
+        <div class="below-banner-text">
+            <span class="elevated-text">Effortless</span>
+            <span class="style-text">Style</span>
+        </div>
+
+        <div class="features-text">
+            <span class="feature">BREATHABLE QUALITY </span>
+            <span class="feature">EASY TO CARE</span>
+            <span class="feature">MODEST LUXURY</span>
+        </div>
+       
+    </div>
+        
+        <section class="brand-section" >
+            <div class="brand-content">
+                <div class="left-content">
+                    <p>Mehnaz is a renowned modest clothing brand that celebrates the essence of elegance and grace. With a focus on contemporary yet modest designs, we offer a wide range of premium garments crafted from high-quality fabrics. Our collections are designed to empower women, combining comfort and sophistication to suit various occasions. At Mehnaz, we believe in fashion as a form of self-expression, blending tradition with modernity to create timeless pieces that reflect individuality and modesty.</p>
+                </div>
+                <div class="right-content">
+                    <h2 class="big-text">10,000+</h2>
+                    <p class="happy-customers">OPTIONS TO REDEFINE MODESTY</p>
+                </div>
+            </div>
+        </section>
+
+        
+        <section id="abaya-section" class="image-gallery">
+            <h2 class="gallery-title animated-title">CLOTHING</h2>
+            <div class="gallery">
+                <!-- Everyday Abaya -->
+                <div class="gallery-item">
+                    <img src="dm1.jpg" alt="Dress">
+                    <div class="overlay">
+                        <h3>DRESSES</h3>
+                        <p>A simple and comfortable dresses designed for daily wear with a focus on practicality and modesty.</p>
+                    </div>
+                </div>
+                <!-- Embroidered Abaya -->
+                <div class="gallery-item">
+                    <img src="dm2.jpg" alt="T-shirts">
+                    <div class="overlay">
+                        <h3>T-SHIRTS</h3>
+                        <p>Features intricate embroidery, adding elegance and sophistication for formal or festive occasions.</p>
+                    </div>
+                </div>
+                <!-- Two-Piece Abaya Set -->
+                <div class="gallery-item">
+                    <img src="dm3.jpg" alt="BODYCON">
+                    <div class="overlay">
+                        <h3>BODYCON</h3>
+                        <p>Includes a matching inner dress or top and an Bodycon, offering a coordinated and stylish look.</p>
+                    </div>
+                </div>
+                <!-- Three-Piece Abaya Set -->
+                <div class="gallery-item">
+                    <img src="dm4.jpg" alt="Three-Piece Abaya Set">
+                    <div class="overlay">
+                        <h3>TROUSERS</h3>
+                        <p>Well fitted trousers for all body types!</p>
+                    </div>
+                </div>
+                <!-- Open Abayas -->
+                <div class="gallery-item">
+                    <img src="dm5.jpg" alt="Open Abayas">
+                    <div class="overlay">
+                        <h3>JEANS</h3>
+                        <p>Designed these versatile jeans can be layered over other fits and styled with belts.</p>
+                    </div>
+                </div>
+                <!-- Reversible Abayas -->
+                <div class="gallery-item">
+                    <img src="dm6.jpg" alt="Reversible Abayas">
+                    <div class="overlay">
+                        <h3>SHORTS</h3>
+                        <p>A dual-purpose design that offers two distinct styles or colors in shorts for added versatility.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        
+        <section class="hijab-section" id = "Hijab">
+            <div class="hijab-content">
+                <!-- Left Half Section: HIJAB Text and Features -->
+                <div class="left-half">
+                    <div class="hijab-text">WATCH</div>
+                    <div class="features-list">
+                        <h3>WE OFFER YOU WITH</h3>
+                        <ul>
+                            <li><span class="icon"><i class="fas fa-certificate"></i></span> High-Quality </li>
+                            <li><span class="icon"><i class="fas fa-smile"></i></span> Comfortable</li>
+                            <li><span class="icon"><i class="fas fa-palette"></i></span> Modern and Elegant Design</li>
+                            <li><span class="icon"><i class="fas fa-paint-brush"></i></span>A Wide Range of Colors </li>
+                            <li><span class="icon"><i class="fas fa-tshirt"></i></span>Non-Slip Designs</li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <!-- Right Half Section: Image -->
+                <div class="right-half">
+                    <img src="WATCH.jpg" alt="Mehnaz Hijab">
+                </div>
+            </div>
+        </section>
+
+        <section class="perfume-section" id="Perfume">
+            <h2 class="perfume-title">PERFUME</h2>
+            <div class="perfume-grid">
+                <!-- First Image -->
+                <div class="perfume-item">
+                    <div class="image-container">
+                        <img src="18.png" alt="Perfume 1">
+                        <div class="overlay">
+                            <i class="fas fa-star"></i>
+                            <p>Rich and Long-lasting</p>
+                        </div>
+                    </div>
+                </div>
+                <!-- Second Image -->
+                <div class="perfume-item">
+                    <div class="image-container">
+                        <img src="19.png" alt="Perfume 2">
+                        <div class="overlay">
+                            <i class="fas fa-leaf"></i>
+                            <p>Eco-Friendly Ingredients</p>
+                        </div>
+                    </div>
+                </div>
+                <!-- Third Image -->
+                <div class="perfume-item">
+                    <div class="image-container">
+                        <img src="20.png" alt="Perfume 3">
+                        <div class="overlay">
+                            <i class="fas fa-certificate"></i>
+                            <p>Certified Cruelty-Free</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+
+          
+        <section class="customer-reviews-section">
+            <h2 class="reviews-title">Customer Reviews</h2>
+            <div class="reviews-container">
+              <!-- Customer 1 -->
+              <div class="review-item">
+                <img src="9.png" alt="Customer 1" class="customer-image" />
+                <p class="customer-name">JOHN DOE</p>
+                <hr class="review-line"/>
+                <p class="customer-review">"Absolutely divine! Mehnaz perfumes offer a luxurious blend of captivating scents that linger all day, making every moment unforgettable."</p>
+              </div>
+          
+              <!-- Customer 2 -->
+              <div class="review-item">
+                <img src="21.png" alt="Customer 2" class="customer-image" />
+                <p class="customer-name">ZAINAB LINA</p>
+                <hr class="review-line"/>
+                <p class="customer-review">"Perfectly crafted abayas that combine style and modesty, ideal for any occasion."</p>
+              </div>
+          
+              <!-- Customer 3 -->
+              <div class="review-item">
+                <img src="22.png" alt="Customer 3" class="customer-image" />
+                <p class="customer-name">MARIAM ELLA</p>
+                <hr class="review-line"/>
+                <p class="customer-review">"Mehnaz hijabs are lightweight, stylish, and easy to style—perfect for everyday wear."</p>
+              </div>
+            </div>
+            <!-- Pagination dots -->
+            <div class="reviews-dots">
+              <span class="dot active"></span>
+              <span class="dot"></span>
+              <span class="dot"></span>
+            </div>
+          </section>
+          
+          
+ 
+          <footer class="footer">
+            <!-- Desktop Footer (visible on screens wider than 455px) -->
+            <div class="desktop-footer">
+              <!-- Title (Logo) on the Left -->
+              <div class="footer-header">
+                <div class="footer-logo-container">
+                  <img src="logo_black.png" alt="Logo" class="footer-logo">
+                </div>
+              </div>
+              <hr class="footer-line" />
+              <!-- Footer Content -->
+              <div class="footer-content">
+                <!-- Left Section: Categories and About side by side -->
+                <div class="footer-left">
+                  <!-- Categories Section -->
+                  <div class="footer-column">
+                    <h3>Categories</h3>
+                    <ul>
+                      <li><a href="#home">Home</a></li>
+                      <li><a href="#abaya-section">Clothing</a></li>
+                      <li><a href="#Hijab">Watch</a></li>
+                      <li><a href="#Perfume">Perfumes</a></li>
+                      <li><a href="#Testimonies">Testimonies</a></li>
+                    </ul>
+                  </div>
+                  <!-- About Section -->
+                  <div class="footer-column about-section">
+                    <h3>About</h3>
+                    <ul>
+                      <li><a href="##about-us">Our Team</a></li>
+                      <li><a href="#https://medium.com/">Blog</a></li>
+                    </ul>
+                  </div>
+                </div>
+                <!-- Right Section: Contact Us -->
+                <div class="footer-right">
+                  <h3>Contact Us</h3>
+                  <address>
+                    Mehnaz Modest Wear,<br />
+                    Shop #12, Al Fahidi Street,<br />
+                    Bur Dubai, Dubai, UAE<br />
+                    Email: contact@mehnazstore.com<br />
+                    Phone: +123 456 7890
+                  </address>
+                </div>
+              </div>
+              <hr class="footer-line" />
+              <!-- Social Media Links -->
+              <div class="footer-social">
+                <a href="#" class="social-btn">Facebook</a>
+                <a href="https://www.instagram.com/mehnaz.abaya/?utm_source=qr&igsh=MW90ZGVra3ExeGFyeg%3D%3D#" class="social-btn">Instagram</a>
+                <a href="#" class="social-btn">TikTok</a>
+              </div>
+              <!-- Copyright -->
+              <div class="footer-copyright">
+                <p>© 2025, <a href="#logo" style="color: white;">Mehnaz</a>. All Rights Reserved.</p>
+              </div>
+            </div>
+          
+            <!-- Mobile Footer (visible on screens up to 455px) -->
+            <div class="mobile-footer">
+              <!-- Header: Logo on the Left (centered on mobile) -->
+              <div class="footer-header">
+                <div class="footer-logo-container">
+                  <img src="logo_black.png" alt="Logo" class="footer-logo">
+                </div>
+              </div>
+              <hr class="footer-line" />
+              <!-- Quick Links Section -->
+              <div class="mobile-quick-links">
+                <h3>Quick Links</h3>
+                <ul>
+                  <li><a href="#home">Home</a></li>
+                  <li><a href="#abaya-section">Abayas</a></li>
+                  <li><a href="#Hijab">Hijabs</a></li>
+                  <li><a href="#Perfume">Perfumes</a></li>
+                  <li><a href="#Testimonies">Testimonies</a></li>
+                  <li><a href="##about-us">Our Team</a></li>
+                  <li><a href="#https://medium.com/">Blog</a></li>
+                </ul>
+              </div>
+              <!-- Social Buttons Row (only TikTok and Instagram) -->
+              <div class="mobile-social">
+                <a href="" class="social-btn">Instagram</a>
+                <a href="#" class="social-btn">TikTok</a>
+              </div>
+              <!-- Copyright -->
+              <div class="mobile-copyright">
+                <p>© 2025, <a href="#logo" style="color: white;">Mehnaz</a>. All Rights Reserved.</p>
+              </div>
+            </div>
+          </footer>
+          
+    </header>
+</body>
+</html>
